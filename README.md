@@ -2,8 +2,8 @@
 
 ## Live Demo and Showcase: 
 
-- Try it in your browser on p5.js (editor.p5js.org/camii06/sketches/jL6IvVK2U)
-- Highlighted in The Coding Train Passenger Showcase (thecodingtrain.com/showcase)
+- Try it in your browser on [p5.js web editor](editor.p5js.org/camii06/sketches/jL6IvVK2U)
+- Highlighted in [The Coding Train Passenger Showcase](thecodingtrain.com/showcase)
 
 ## Description
 
